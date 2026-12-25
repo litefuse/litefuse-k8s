@@ -57,15 +57,15 @@ The published package bundles all sub-chart dependencies — no `helm repo add`
 needed:
 
 ```sh
-helm install litefuse oci://ghcr.io/litefuse/litefuse --version 1.0.0 \
+helm install litefuse oci://ghcr.io/litefuse/litefuse --version 1.0.1 \
   -n litefuse --create-namespace
 ```
 
 Discover the configuration without cloning the repository:
 
 ```sh
-helm show values oci://ghcr.io/litefuse/litefuse --version 1.0.0   # all options, annotated
-helm show readme oci://ghcr.io/litefuse/litefuse --version 1.0.0   # this document
+helm show values oci://ghcr.io/litefuse/litefuse --version 1.0.1   # all options, annotated
+helm show readme oci://ghcr.io/litefuse/litefuse --version 1.0.1   # this document
 ```
 
 ### From source

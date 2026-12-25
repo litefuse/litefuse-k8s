@@ -32,7 +32,7 @@ stack; each can be pointed at an external/managed service independently.
 The published package bundles all sub-chart dependencies:
 
 ```sh
-helm install litefuse oci://ghcr.io/litefuse/litefuse --version 1.0.0 \
+helm install litefuse oci://ghcr.io/litefuse/litefuse --version 1.0.1 \
   -n litefuse --create-namespace
 ```
 
